@@ -1,0 +1,22 @@
+{
+  "itemGroup.vacuumtubes": "Vacuum Tubes",
+
+  "block.vacuumtubes.vacuum_tube": "Vacuum Tube",
+  "block.vacuumtubes.vacuum_tube_launcher": "Vacuum Tube Launcher",
+  "block.vacuumtubes.vacuum_tube_receptacle": "Vacuum Tube Receptacle",
+  "block.vacuumtubes.router": "Router",
+  "block.vacuumtubes.package_cannon": "Package Cannon",
+  "block.vacuumtubes.package_accelerator": "Package Accelerator",
+
+  "item.vacuumtubes.package_container_normal": "Package Container",
+  "item.vacuumtubes.package_container_cannon": "Cannon Package Container",
+  "item.vacuumtubes.path_programmer": "Path Programmer",
+
+  "vacuumtubes.configuration.title": "Vacuum Tubes Configs",
+  "vacuumtubes.configuration.section.vacuumtubes.common.toml": "Vacuum Tubes Configs",
+  "vacuumtubes.configuration.section.vacuumtubes.common.toml.title": "Vacuum Tubes Configs",
+  "vacuumtubes.configuration.items": "Item List",
+  "vacuumtubes.configuration.logDirtBlock": "Log Dirt Block",
+  "vacuumtubes.configuration.magicNumberIntroduction": "Magic Number Text",
+  "vacuumtubes.configuration.magicNumber": "Magic Number"
+}

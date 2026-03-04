@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "vacuumtubes:item/package_container_normal"
+  }
+}

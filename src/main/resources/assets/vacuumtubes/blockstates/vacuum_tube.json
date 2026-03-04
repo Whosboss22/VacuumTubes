@@ -1,0 +1,29 @@
+{
+  "multipart": [
+    {   "when": { "render_package": "false" },
+      "apply": { "model": "vacuumtubes:block/vacuum_tube/vacuum_tube_core"}
+    },
+    {   "when": { "render_package": "true" },
+      "apply": { "model": "vacuumtubes:block/vacuum_tube/vacuum_tube_core_has_package"}
+    },
+
+    {   "when": { "connected_down": "true" },
+      "apply": { "model": "vacuumtubes:block/vacuum_tube/vacuum_tube_part", "x": 90, "uvlock": false }
+    },
+    {   "when": { "connected_up": "true" },
+      "apply": { "model": "vacuumtubes:block/vacuum_tube/vacuum_tube_part", "x": 270, "uvlock": false }
+    },
+    {   "when": { "connected_north": "true" },
+      "apply": { "model": "vacuumtubes:block/vacuum_tube/vacuum_tube_part", "uvlock": false }
+    },
+    {   "when": { "connected_south": "true" },
+      "apply": { "model": "vacuumtubes:block/vacuum_tube/vacuum_tube_part", "y": 180, "uvlock": false }
+    },
+    {   "when": { "connected_west": "true" },
+      "apply": { "model": "vacuumtubes:block/vacuum_tube/vacuum_tube_part", "y": 270, "uvlock": false }
+    },
+    {   "when": { "connected_east": "true" },
+      "apply": { "model": "vacuumtubes:block/vacuum_tube/vacuum_tube_part", "y": 90, "uvlock": false }
+    }
+  ]
+}

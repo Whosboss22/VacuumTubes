@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=up": { "model": "vacuumtubes:block/vacuum_tube_receptacle", "x": 270 },
+    "facing=down": { "model": "vacuumtubes:block/vacuum_tube_receptacle", "x": 90 },
+    "facing=north": { "model": "vacuumtubes:block/vacuum_tube_receptacle" },
+    "facing=south": { "model": "vacuumtubes:block/vacuum_tube_receptacle", "y": 180 },
+    "facing=east": { "model": "vacuumtubes:block/vacuum_tube_receptacle", "y": 90 },
+    "facing=west": { "model": "vacuumtubes:block/vacuum_tube_receptacle", "y": 270 }
+  }
+}

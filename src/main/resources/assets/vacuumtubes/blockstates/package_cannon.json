@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=up": { "model": "vacuumtubes:block/package_cannon", "x": 270 },
+    "facing=down": { "model": "vacuumtubes:block/package_cannon", "x": 90 },
+    "facing=north": { "model": "vacuumtubes:block/package_cannon" },
+    "facing=south": { "model": "vacuumtubes:block/package_cannon", "y": 180 },
+    "facing=east": { "model": "vacuumtubes:block/package_cannon", "y": 90 },
+    "facing=west": { "model": "vacuumtubes:block/package_cannon", "y": 270 }
+  }
+}
