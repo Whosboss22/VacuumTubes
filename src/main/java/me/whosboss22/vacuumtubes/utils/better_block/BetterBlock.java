@@ -24,22 +24,13 @@ public abstract class BetterBlock extends Block implements EntityBlock {
         return createBlockEntity(pos, state);
     }
 
-    protected void onPlaced(BlockState state, Level level, BlockPos pos, BlockState oldState, boolean movedByPiston) {
-
-    }
-
     @Override
-    protected final void onPlace(BlockState state, Level level, BlockPos pos, BlockState oldState, boolean movedByPiston) {
+    protected void onPlace(BlockState state, Level level, BlockPos pos, BlockState oldState, boolean movedByPiston) {
         super.onPlace(state, level, pos, oldState, movedByPiston);
         blockEntity = (BetterBlockEntity) level.getBlockEntity(pos);
-        onPlaced(state, level, pos, oldState, movedByPiston);
     }
 
-    public <T> T getSavedData(String name) {
-        return blockEntity.getSavedData(name);
-    }
-
-    public void setSavedData(String name, Object object) {
-        blockEntity.setSavedData(name, object);
+    public BetterBlockEntity getBlockEntity() {
+        return blockEntity;
     }
 }
